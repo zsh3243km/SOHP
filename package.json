@@ -1,9 +1,9 @@
 
 {
-  "name": "socks5-over-https-proxy",
-  "version": "1.0.0",
+  "name": "sohp",
+  "version": "1.5.0",
   "private": true,
-  "description": "SOCKS5 server forwarding connections through an HTTPS CONNECT proxy",
+  "description": "SOHP",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
