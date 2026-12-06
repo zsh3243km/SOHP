@@ -1,0 +1,14 @@
+
+{
+  "name": "socks5-over-https-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOCKS5 server forwarding connections through an HTTPS CONNECT proxy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
