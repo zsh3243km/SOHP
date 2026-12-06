@@ -141,7 +141,7 @@ function connectThroughHttpsProxy(host, port, client, initialData, getPendingDat
     servername: net.isIP(config.upstreamHost)
       ? undefined
       : config.upstreamHost,
-    rejectUnauthorized: true
+    rejectUnauthorized: false
   });
 
   let response = Buffer.alloc(0);
